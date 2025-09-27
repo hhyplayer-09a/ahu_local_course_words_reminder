@@ -1,0 +1,2 @@
+# ahu_local_course_words_reminder
+安徽大学本地课程与单词提醒系统
